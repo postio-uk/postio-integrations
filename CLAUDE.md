@@ -154,5 +154,5 @@ Never finish a session with it still running.
 - Per-language server SDKs (Python / Go / PHP / Ruby / .NET) — each
   in its own repo: `postio-uk/postio-{python,go,php,ruby,dotnet}`.
 - Per-platform plugins — WordPress (`postio-uk/postio-wordpress-plugin`),
-  Shopify, Zapier — each in its own repo.
+  Zapier — each in its own repo.
 - The marketing site + customer dashboard — `postio-uk/postio-www`.
