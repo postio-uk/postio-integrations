@@ -19,7 +19,7 @@ overrides:
   '@hono/node-server@>=2 <2.1.6': 2.1.6
   qs@>=6 <6.16.1: 6.16.1
   yaml@>=1 <1.10.3: 1.10.3
-  cross-spawn@>=7 <7.1.0: 7.1.0
+  cross-spawn@>=7 <7.1.2: 7.1.2
   # Cross-major lifts, checked against each caller (build tooling only):
   # uuid 8/10 -> 11: postman-collection and langchain (n8n node-cli) call
   #   only v1/v4/v7 with no buffer arg; 11 keeps the same CJS + ESM exports.
